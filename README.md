@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/shivsamar/Leetcode-submission/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/shivsamar/Leetcode-submission/tree/master/0258-add-digits) |
 | [0633-sum-of-square-numbers](https://github.com/shivsamar/Leetcode-submission/tree/master/0633-sum-of-square-numbers) |
+| [0812-largest-triangle-area](https://github.com/shivsamar/Leetcode-submission/tree/master/0812-largest-triangle-area) |
 | [1323-maximum-69-number](https://github.com/shivsamar/Leetcode-submission/tree/master/1323-maximum-69-number) |
 | [3227-vowels-game-in-a-string](https://github.com/shivsamar/Leetcode-submission/tree/master/3227-vowels-game-in-a-string) |
 ## Bit Manipulation
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/shivsamar/Leetcode-submission/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/shivsamar/Leetcode-submission/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shivsamar/Leetcode-submission/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0812-largest-triangle-area](https://github.com/shivsamar/Leetcode-submission/tree/master/0812-largest-triangle-area) |
 ## Two Pointers
 |  |
 | ------- |
@@ -75,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3227-vowels-game-in-a-string](https://github.com/shivsamar/Leetcode-submission/tree/master/3227-vowels-game-in-a-string) |
+## Geometry
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/shivsamar/Leetcode-submission/tree/master/0812-largest-triangle-area) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/shivsamar/Leetcode-submission/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
